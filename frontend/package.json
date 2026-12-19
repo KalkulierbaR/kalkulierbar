@@ -36,7 +36,7 @@
         "preact": "10.29.8",
         "preact-iso": "2.12.2",
         "preact-markup": "2.1.1",
-        "preact-render-to-string": "6.8.3",
+        "preact-render-to-string": "6.8.4",
         "react-hint": "3.2.1",
         "serve": "14.2.8",
         "sha3": "2.1.4"
@@ -52,7 +52,7 @@
         "husky": "9.1.7",
         "lint-staged": "15.5.0",
         "per-env": "1.0.2",
-        "prettier": "3.10.1",
+        "prettier": "3.10.3",
         "sass": "1.108.2",
         "typescript": "5.9.3",
         "vite": "8.3.8",
