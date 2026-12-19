@@ -5758,8 +5758,8 @@ __metadata:
     preact: "npm:10.29.8"
     preact-iso: "npm:2.12.2"
     preact-markup: "npm:2.1.1"
-    preact-render-to-string: "npm:6.8.3"
-    prettier: "npm:3.10.1"
+    preact-render-to-string: "npm:6.8.4"
+    prettier: "npm:3.10.3"
     react-hint: "npm:3.2.1"
     sass: "npm:1.108.2"
     serve: "npm:14.2.8"
@@ -7406,12 +7406,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"preact-render-to-string@npm:6.8.3":
-  version: 6.8.3
-  resolution: "preact-render-to-string@npm:6.8.3"
+"preact-render-to-string@npm:6.8.4":
+  version: 6.8.4
+  resolution: "preact-render-to-string@npm:6.8.4"
   peerDependencies:
     preact: ">=10 || >= 11.0.0-0"
-  checksum: 10/692b3c754535b185db4beb743b11d150018b16c3497f6be3206b1e00629c2d915bb50b06eeef66967a379c37b8f0cfddb621bc5b99323526bcd6d9eb39bb8e6c
+  checksum: 10/f4426562bba7e90fb636da79c5b97ab1fd86cea23601b493f90afe9dbc82b6300cf32ee89165a8d90a8204b99c8fcafa9381ba05240245af26dcbdd0b2e4a021
   languageName: node
   linkType: hard
 
@@ -7434,12 +7434,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:3.10.3":
+  version: 3.10.3
+  resolution: "prettier@npm:3.10.3"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10/ab4fc7bbee5823eb99200f89172e1dc360a8225facc19db336f30aa4e089bd8576f141ca8e129ce6ce850f1d7beb4d6e8b7630c2522b3b2fdc62330114f828b2
+  checksum: 10/45b173b97062db81e82d58d46ee6d88c6053d6607973aa22fa86e33e9ec6fcc52fa52bb2314053c9665766df3e58b264945ec095e8325df3e1f26b7a40ff8947
   languageName: node
   linkType: hard
 
