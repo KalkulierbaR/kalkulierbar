@@ -32,7 +32,7 @@
     "dependencies": {
         "@material/radio": "4.0.0",
         "@material/switch": "4.0.0",
-        "firebase-tools": "15.40.0",
+        "firebase-tools": "16.0.1",
         "preact": "10.29.8",
         "preact-iso": "2.12.2",
         "preact-markup": "2.1.1",
