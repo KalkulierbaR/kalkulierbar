@@ -2,7 +2,7 @@ plugins {
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.serialization") version "2.5.0"
     application
-    id("org.jmailen.kotlinter") version "5.7.1"
+    id("org.jmailen.kotlinter") version "6.0.0"
     id("io.gitlab.arturbosch.detekt") version "1.23.8"
     id("com.gradleup.shadow") version "9.6.1"
     id("java")
